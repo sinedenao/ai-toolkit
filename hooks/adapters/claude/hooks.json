@@ -1,0 +1,14 @@
+{
+  "hooks": [
+    {
+      "event": "PreToolUse",
+      "description": "Run security‑audit skill before any tool use",
+      "action": "security-audit $ARGUMENTS"
+    },
+    {
+      "event": "PostToolUse",
+      "description": "Log results after tool execution",
+      "action": "echo \"Tool completed: $TOOL_NAME\""
+    }
+  ]
+}

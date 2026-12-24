@@ -1,0 +1,10 @@
+# Codex hooks configuration
+[[hooks]]
+name = "pre-tool-use"
+enabled = true
+run = "security-audit $ARGUMENTS"
+
+[[hooks]]
+name = "post-tool-use"
+enabled = true
+run = "echo \"Tool completed\""

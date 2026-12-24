@@ -1,22 +1,44 @@
 {
   "name": "ai-toolkit",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "description": "Generic AI development toolkit (cross‑platform)",
   "platforms": ["claude", "codex", "gemini", "copilot"],
   "skills": [
-    { "name": "code-review" }
+    { "name": "code-review" },
+    { "name": "security-audit" },
+    { "name": "api-design" },
+    { "name": "error-handling" },
+    { "name": "documentation" },
+    { "name": "nodejs" },
+    { "name": "express" },
+    { "name": "prisma" },
+    { "name": "react" },
+    { "name": "typescript" },
+    { "name": "docker" },
+    { "name": "postgresql" },
+    { "name": "nextjs" },
+    { "name": "nestjs" },
+    { "name": "testing" },
+    { "name": "git-workflow" },
+    { "name": "performance" }
   ],
   "agents": [
     "software-architect",
     "senior-developer",
     "code-reviewer",
-    "test-engineer"
+    "test-engineer",
+    "security-auditor",
+    "database-designer",
+    "backend-developer",
+    "frontend-developer",
+    "devops-engineer"
   ],
   "workflows": [
     "feature-development",
     "bug-fixing",
     "code-review",
-    "refactoring"
+    "refactoring",
+    "security-review"
   ],
   "adapters": [
     "claude",
