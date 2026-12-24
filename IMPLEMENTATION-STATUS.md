@@ -17,7 +17,6 @@
 - **Pending**:
   - Adapter READMEs for gemini/copilot need official doc validation.
   - MCP integration setup.
-  - First push to GitHub.
 - **Git repo initialized**: `C:/Projetos/ai-toolkit/.git` (branch `main`).
 - **Phase 4 (CI/CD)**: started.
 - **Completed**:
@@ -29,6 +28,7 @@
 - **Completed**:
   - Repositories pushed to GitHub under `sinedenao`.
   - `ai-toolkit` visible at <https://github.com/sinedenao/ai-toolkit>.
+  - `.gitignore` updated to ignore `.vercel/` (Vercel deployments).
 - **Pending**:
   - Adapter READMEs for gemini/copilot need official doc validation.
   - MCP integration setup.
