@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate structure
+        run: node tests/test-structure.js
+      - name: Validate manifest JSON
+        run: node -e "JSON.parse(require('fs').readFileSync('manifest/manifest.json','utf8')); console.log('manifest OK')"
+      - name: Validate code-review SKILL frontmatter
+        run: node -e "const fs=require('fs'); const s=fs.readFileSync('skills/general/code-review/SKILL.md','utf8'); if(!s.startsWith('---')){console.error('missing frontmatter');process.exit(1)} console.log('frontmatter OK')"

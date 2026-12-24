@@ -1,0 +1,16 @@
+{
+  "name": "ai-toolkit",
+  "version": "0.1.0",
+  "description": "Generic cross-platform AI development toolkit (skills, agents, workflows, hooks, adapters).",
+  "license": "MIT",
+  "bin": {
+    "ai-toolkit": "installer/cli.js"
+  },
+  "scripts": {
+    "test": "node tests/test-structure.js",
+    "lint": "node scripts/validate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

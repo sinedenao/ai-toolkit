@@ -19,4 +19,17 @@
   - MCP integration setup.
   - First push to GitHub.
 - **Git repo initialized**: `C:/Projetos/ai-toolkit/.git` (branch `main`).
-- **Next step**: Validate gemini/copilot adapter docs, then GitHub remote confirmation for push.
+- **Phase 4 (CI/CD)**: started.
+- **Completed**:
+  - GitHub Actions CI workflow `.github/workflows/ci.yml` (structure + manifest validation).
+  - CLI installer `installer/cli.js` with `install` and `doctor` commands.
+  - `package.json` with `bin ai-toolkit` and scripts.
+  - Local `doctor` and `install --dry-run` verified.
+- **Phase 5 (GitHub Remote)**: started.
+- **Completed**:
+  - Repositories pushed to GitHub under `sinedenao`.
+  - `ai-toolkit` visible at <https://github.com/sinedenao/ai-toolkit>.
+- **Pending**:
+  - Adapter READMEs for gemini/copilot need official doc validation.
+  - MCP integration setup.
+- **Next**: Validate gemini/copilot adapter docs, then final GitHub confirmation.
