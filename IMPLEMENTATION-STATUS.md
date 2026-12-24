@@ -3,18 +3,20 @@
 - **Phase 3 (AI Toolkit MVP)**: started.
 - **Completed**:
   - Root README, CONTRIBUTING, SECURITY, LICENSE.
-  - `manifest/manifest.json`.
-  - Primary skill `code-review/SKILL.md` (frontmatter + body).
-  - Template `skills/general/code-review/template/skill-template.md`.
-  - Workflow `workflows/code-review/WORKFLOW.md`.
-  - Agent skeleton `agents/code-reviewer/AGENT.md`.
-  - Install guide `install/README.md`.
-  - Stub test `tests/test-structure.js`.
-  - Docs outline `docs/architecture-decisions.md`.
+  - manifest/manifest.json.
+  - Primary skill `code-review/SKILL.md` + template.
+  - Tech‑skill sub‑trees: react, typescript, nextjs, nestjs, postgresql, docker.
+  - Agents: software-architect, senior-developer, code-reviewer, test-engineer.
+  - Workflows: code-review, feature-development, bug-fixing, refactoring.
+  - Hooks: common/adapters/README; MCP/; installer/README.
+  - Scripts: validate.sh, lint.sh, audit.sh.
+  - Tests: test-structure.js.
+  - Docs: architecture-decisions.md.
+  - .gitignore, adapters READMEs (claude/codex verified; gemini/copilot pending doc validation), install guide.
+  - Git repo initialized & committed (`74ed144`).
 - **Pending**:
-  - Full technology‑subtree skills (react, typescript, nextjs, nestjs, postgresql, docker).
+  - Adapter READMEs for gemini/copilot need official doc validation.
   - MCP integration setup.
-  - Installer polishing (conflict detection, removal).
-  - First push to GitHub (repo initialized locally).
+  - First push to GitHub.
 - **Git repo initialized**: `C:/Projetos/ai-toolkit/.git` (branch `main`).
-- **Next step**: Initial commit, GitHub remote, then expand technology skills.
+- **Next step**: Validate gemini/copilot adapter docs, then GitHub remote confirmation for push.
